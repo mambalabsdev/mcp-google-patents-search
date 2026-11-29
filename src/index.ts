@@ -214,7 +214,7 @@ server.registerTool(
       "Search Google Patents by keywords, assignee, inventor, country, status, and date, or read patents by publication number. Returns one row per patent with title, dates, inventors, assignee, and links; with include_details also abstract, claims, CPC codes, legal status, citation counts, and legal events.",
     annotations: {
       title: "Search Google Patents",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
