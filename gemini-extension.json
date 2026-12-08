@@ -1,0 +1,25 @@
+{
+  "name": "mcp-google-patents-search",
+  "version": "1.0.4",
+  "description": "MCP server for Google Patents Search: patents by keyword, assignee, inventor, and date from Google Patents.",
+  "mcpServers": {
+    "mcp-google-patents-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-patents-search"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
