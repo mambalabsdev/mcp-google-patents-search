@@ -1,0 +1,49 @@
+{
+  "name": "mamba-google-patents-search",
+  "displayName": "Google Patents Search",
+  "version": "1.0.4",
+  "description": "MCP server for Google Patents Search: patents by keyword, assignee, inventor, and date from Google Patents.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-patents-search",
+  "repository": "https://github.com/mambalabsdev/mcp-google-patents-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google-patents",
+    "patents",
+    "patent-search",
+    "prior-art",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/google-patents-search",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-google-patents-search/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-google-patents-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-patents-search@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
