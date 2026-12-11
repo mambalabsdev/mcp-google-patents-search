@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Google Patents Search actor on Apify. Google Pa
 
 ## What it does
 
-Takes search terms, an assignee or inventor, filters, or patent numbers and returns one row per patent from Google Patents, with full patent page details when asked.
+Takes search terms, an assignee or inventor, filters, or patent numbers and returns one row per patent from Google Patents, with full patent page details when asked. Each row also carries `assignee_normalized` for grouping by owner, and detail rows carry `days_to_expiration` and `expiring_within_12_months`.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

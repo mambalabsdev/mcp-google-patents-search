@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search Google Patents",
     description:
-      "Search Google Patents by keywords, assignee, inventor, country, status, and date, or read patents by publication number. Returns one row per patent with title, dates, inventors, assignee, and links; with include_details also abstract, claims, CPC codes, legal status, citation counts, and legal events.",
+      "Search Google Patents by keywords, assignee, inventor, country, status, and date, or read patents by publication number. Returns one row per patent with title, dates, inventors, assignee, and links; with include_details also abstract, claims, CPC codes, legal status, citation counts, and legal events. Each patent row also carries assignee_normalized, and detail rows carry days_to_expiration and expiring_within_12_months.",
     annotations: {
       title: "Search Google Patents",
       readOnlyHint: false,
