@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Google Patents Search actor on Apify. Google Patents results as rows.
 
+![Google Patents Search output sample](docs/screenshots/google-patents-search.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
