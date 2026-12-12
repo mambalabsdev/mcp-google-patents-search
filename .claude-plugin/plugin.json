@@ -1,7 +1,7 @@
 {
   "name": "mamba-google-patents-search",
   "displayName": "Google Patents Search",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Google Patents Search: patents by keyword, assignee, inventor, and date from Google Patents.",
   "author": {
     "name": "Mamba Labs",
@@ -39,7 +39,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-google-patents-search@1.0.4"
+        "@mambalabsdev/mcp-google-patents-search@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"

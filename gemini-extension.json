@@ -1,6 +1,6 @@
 {
   "name": "mcp-google-patents-search",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Google Patents Search: patents by keyword, assignee, inventor, and date from Google Patents.",
   "mcpServers": {
     "mcp-google-patents-search": {
